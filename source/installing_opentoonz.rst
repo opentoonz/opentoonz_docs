@@ -204,6 +204,8 @@ Flatpak
 
 ``flatpak run io.github.OpenToonz``
 
+.. note:: The Flatpak version does not include the Subversion client and cannot use the one installed on your system, so the :ref:`version control <using_the_version_control>` features do not work with it. A workaround is described in `this issue comment <https://github.com/opentoonz/opentoonz/issues/7281#issuecomment-7437658968>`_. Support in the Flatpak package is tracked in `flathub/io.github.OpenToonz#27 <https://github.com/flathub/io.github.OpenToonz/issues/27>`_.
+
 .. _snap:
 
 Snap
